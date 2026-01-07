@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net6.0</TargetFramework>
+        <GamePath>C:\Users\DaniPraivet\Desktop\Stardew Valley\</GamePath>
+        <ImplicitUsings>disable</ImplicitUsings> 
+        <Nullable>disable</Nullable>
+        <LangVersion>latest</LangVersion>
+        <EnableHarmony>true</EnableHarmony>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+    </ItemGroup>
+
+</Project>
